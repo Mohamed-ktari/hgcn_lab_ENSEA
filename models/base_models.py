@@ -10,7 +10,7 @@ from layers.layers import FermiDiracDecoder
 import layers.hyp_layers as hyp_layers
 import manifolds
 import models.encoders as encoders
-from models.decoders import model2decoder
+from models.decoders import model2decoder,mlr2decoder
 from utils.eval_utils import acc_f1
 
 
@@ -58,7 +58,12 @@ class NCModel(BaseModel):
 
     def __init__(self, args):
         super(NCModel, self).__init__(args)
-        self.decoder = model2decoder[args.model](self.c, args)
+        #self.decoder = model2decoder[args.model](self.c, args)
+        dec = getattr(args, 'decoder', 'linear')
+        if dec == 'linear':
+            self.decoder = model2decoder[args.model](self.c, args)
+        else:
+            self.decoder = mlr2decoder[dec](self.c, args)
         if args.n_classes > 2:
             self.f1_average = 'micro'
         else:
