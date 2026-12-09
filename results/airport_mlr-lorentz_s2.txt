@@ -1,0 +1,11 @@
+INFO:root:Using: cuda:0
+INFO:root:Using seed 2.
+INFO:root:Num classes: 4
+Traceback (most recent call last):
+  File "train.py", line 151, in <module>
+    train(args)
+  File "train.py", line 68, in train
+    model = Model(args)
+  File "/users/mohaktar43/hardware_lab/hgcn_lab_ENSEA/models/base_models.py", line 66, in __init__
+    self.decoder = mlr2decoder[dec](self.c, args)
+KeyError: 'mlr-lorentz'
