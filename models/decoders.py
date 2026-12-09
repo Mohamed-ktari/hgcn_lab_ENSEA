@@ -138,7 +138,51 @@ class MLRPoincareDecoder(Decoder):
         return self.cls(x)
 
 
-mlr2decoder = {'mlr_poincare': MLRPoincareDecoder}
+
+
+class MLRLorentz(nn.Module):
+    """Lorentz MLR logits, Eq. (4). Input: Poincare points [N, d]. Output: [N, K]."""
+
+    def __init__(self, in_dim, n_classes, c, manifold, fast=True):
+        super(MLRLorentz, self).__init__()
+        self.c = c
+        self.manifold = manifold      # PoincareBall: provides to_hyperboloid
+        self.fast = fast
+        self.z = nn.Parameter(torch.empty(n_classes, in_dim))   # z_k in R^d
+        self.a = nn.Parameter(torch.zeros(n_classes))           # a_k in R
+        nn.init.normal_(self.z, std=in_dim ** -0.5)
+        nn.init.normal_(self.a, std=1e-2)
+
+    def forward(self, x):
+        c = self.c
+        sqrt_c = c ** 0.5
+        h = self.manifold.to_hyperboloid(x, c)       # [N, d+1], time coordinate first
+        x_t, x_s = h[:, 0:1], h[:, 1:]               # [N, 1], [N, d]
+        z_norm = self.z.norm(dim=-1).clamp_min(1e-15)                 # [K]
+        ch, sh = torch.cosh(sqrt_c * self.a), torch.sinh(sqrt_c * self.a)   # [K]
+        num = ch * (x_s @ self.z.t()) - (sh * z_norm) * x_t           # [N, K]
+        if self.fast:
+            den = z_norm                                              # simplified
+        else:                                                         # literal Eq. (4)
+            den = ((ch.unsqueeze(-1) * self.z).pow(2).sum(-1) - (sh * z_norm) ** 2).clamp_min(1e-15).sqrt()
+        return _asinh(sqrt_c * num / den) / sqrt_c
+
+
+class MLRLorentzDecoder(Decoder):
+    def __init__(self, c, args):
+        super(MLRLorentzDecoder, self).__init__(c)
+        self.manifold = getattr(manifolds, args.manifold)()
+        self.input_dim, self.output_dim = args.dim, args.n_classes
+        self.cls = MLRLorentz(args.dim, args.n_classes, c, self.manifold)
+        self.decode_adj = False
+
+    def decode(self, x, adj):
+        x = self.manifold.proj(x, c=self.c)
+        return self.cls(x)
+
+
+mlr2decoder = {'mlr_poincare': MLRPoincareDecoder,
+               'mlr_lorentz': MLRLorentzDecoder}
 
 model2decoder = {
     'GCN': GCNDecoder,

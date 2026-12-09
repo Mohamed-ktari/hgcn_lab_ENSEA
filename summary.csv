@@ -1,5 +1,13 @@
 dataset,decoder,runs,acc mean,acc std,f1 mean,f1 std,time mean (s),time std (s),epochs,params
 airport,linear,5,75.54,2.84,75.54,2.84,11.97,5.32,620,260
+airport,mlr_lorentz,5,78.59,1.01,78.59,1.01,16.94,6.11,814,260
 airport,mlr_poincare,5,76.15,5.91,76.15,5.91,15.80,4.81,680,320
+cora,linear,5,74.26,2.25,74.26,2.25,2.33,0.18,148,23063
+cora,mlr_lorentz,5,76.36,0.74,76.36,0.74,2.29,0.10,131,23063
+cora,mlr_poincare,5,76.12,1.58,76.12,1.58,2.61,0.46,132,23168
 disease_nc,linear,5,73.78,13.30,73.38,3.79,21.72,29.83,1506,16050
+disease_nc,mlr_lorentz,5,78.43,2.96,74.48,4.69,4.73,0.44,294,16050
 disease_nc,mlr_poincare,5,79.92,0.56,75.62,1.16,3.96,0.20,220,16080
+pubmed,linear,5,74.18,0.45,74.18,0.45,3.20,0.27,130,8067
+pubmed,mlr_lorentz,5,73.80,0.31,73.80,0.31,4.19,0.70,157,8067
+pubmed,mlr_poincare,5,73.46,1.51,73.46,1.51,3.63,0.37,122,8112
