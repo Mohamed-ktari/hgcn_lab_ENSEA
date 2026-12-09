@@ -1,0 +1,5 @@
+dataset,decoder,runs,acc mean,acc std,f1 mean,f1 std,time mean (s),time std (s),epochs,params
+airport,linear,5,75.54,2.84,75.54,2.84,11.97,5.32,620,260
+airport,mlr_poincare,5,76.15,5.91,76.15,5.91,15.80,4.81,680,320
+disease_nc,linear,5,73.78,13.30,73.38,3.79,21.72,29.83,1506,16050
+disease_nc,mlr_poincare,5,79.92,0.56,75.62,1.16,3.96,0.20,220,16080

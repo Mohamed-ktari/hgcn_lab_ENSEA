@@ -1,0 +1,79 @@
+INFO:root:Using: cuda:0
+INFO:root:Using seed 5.
+INFO:root:Num classes: 3
+INFO:root:NCModel(
+  (encoder): HGCN(
+    (layers): Sequential(
+      (0): HyperbolicGraphConvolution(
+        (linear): HypLinear(in_features=500, out_features=16, c=tensor([1.], device='cuda:0'))
+        (agg): HypAgg(c=tensor([1.], device='cuda:0'))
+        (hyp_act): HypAct(c_in=tensor([1.], device='cuda:0'), c_out=tensor([1.], device='cuda:0'))
+      )
+    )
+  )
+  (decoder): MLRPoincareDecoder(
+    (cls): MLRPoincare()
+  )
+)
+INFO:root:Total number of parameters: 8112
+INFO:root:Epoch: 0005 lr: 0.01 train_loss: 0.9636 train_acc: 0.8833 train_f1: 0.8833 time: 0.0183s
+INFO:root:Epoch: 0005 val_loss: 1.0220 val_acc: 0.6380 val_f1: 0.6380
+INFO:root:Epoch: 0010 lr: 0.01 train_loss: 0.7072 train_acc: 0.9833 train_f1: 0.9833 time: 0.0184s
+INFO:root:Epoch: 0010 val_loss: 0.8712 val_acc: 0.7300 val_f1: 0.7300
+INFO:root:Epoch: 0015 lr: 0.01 train_loss: 0.3941 train_acc: 0.9833 train_f1: 0.9833 time: 0.0183s
+INFO:root:Epoch: 0015 val_loss: 0.6996 val_acc: 0.7320 val_f1: 0.7320
+INFO:root:Epoch: 0020 lr: 0.01 train_loss: 0.1412 train_acc: 0.9833 train_f1: 0.9833 time: 0.0182s
+INFO:root:Epoch: 0020 val_loss: 0.6323 val_acc: 0.7360 val_f1: 0.7360
+INFO:root:Epoch: 0025 lr: 0.01 train_loss: 0.0302 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0025 val_loss: 0.7991 val_acc: 0.7220 val_f1: 0.7220
+INFO:root:Epoch: 0030 lr: 0.01 train_loss: 0.0038 train_acc: 1.0000 train_f1: 1.0000 time: 0.0185s
+INFO:root:Epoch: 0030 val_loss: 0.9734 val_acc: 0.7380 val_f1: 0.7380
+INFO:root:Epoch: 0035 lr: 0.01 train_loss: 0.0007 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0035 val_loss: 1.2367 val_acc: 0.7400 val_f1: 0.7400
+INFO:root:Epoch: 0040 lr: 0.01 train_loss: 0.0002 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0040 val_loss: 1.4427 val_acc: 0.7500 val_f1: 0.7500
+INFO:root:Epoch: 0045 lr: 0.01 train_loss: 0.0001 train_acc: 1.0000 train_f1: 1.0000 time: 0.0186s
+INFO:root:Epoch: 0045 val_loss: 1.5948 val_acc: 0.7520 val_f1: 0.7520
+INFO:root:Epoch: 0050 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0185s
+INFO:root:Epoch: 0050 val_loss: 1.6998 val_acc: 0.7460 val_f1: 0.7460
+INFO:root:Epoch: 0055 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0185s
+INFO:root:Epoch: 0055 val_loss: 1.7679 val_acc: 0.7400 val_f1: 0.7400
+INFO:root:Epoch: 0060 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0185s
+INFO:root:Epoch: 0060 val_loss: 1.8116 val_acc: 0.7460 val_f1: 0.7460
+INFO:root:Epoch: 0065 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0187s
+INFO:root:Epoch: 0065 val_loss: 1.8397 val_acc: 0.7460 val_f1: 0.7460
+INFO:root:Epoch: 0070 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0187s
+INFO:root:Epoch: 0070 val_loss: 1.8577 val_acc: 0.7460 val_f1: 0.7460
+INFO:root:Epoch: 0075 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0186s
+INFO:root:Epoch: 0075 val_loss: 1.8692 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0080 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0184s
+INFO:root:Epoch: 0080 val_loss: 1.8766 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0085 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0186s
+INFO:root:Epoch: 0085 val_loss: 1.8814 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0090 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0185s
+INFO:root:Epoch: 0090 val_loss: 1.8845 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0095 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0184s
+INFO:root:Epoch: 0095 val_loss: 1.8865 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0100 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0100 val_loss: 1.8880 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0105 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0105 val_loss: 1.8890 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0110 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0110 val_loss: 1.8898 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0115 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0115 val_loss: 1.8905 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0120 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0120 val_loss: 1.8911 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0125 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0183s
+INFO:root:Epoch: 0125 val_loss: 1.8917 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0130 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0184s
+INFO:root:Epoch: 0130 val_loss: 1.8922 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0135 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0185s
+INFO:root:Epoch: 0135 val_loss: 1.8927 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Epoch: 0140 lr: 0.01 train_loss: 0.0000 train_acc: 1.0000 train_f1: 1.0000 time: 0.0184s
+INFO:root:Epoch: 0140 val_loss: 1.8933 val_acc: 0.7440 val_f1: 0.7440
+INFO:root:Early stopping
+INFO:root:Optimization Finished!
+INFO:root:Total time elapsed: 4.0091s
+INFO:root:Val set results: val_loss: 1.5399 val_acc: 0.7540 val_f1: 0.7540
+INFO:root:Test set results: test_loss: 1.6471 test_acc: 0.7170 test_f1: 0.7170
