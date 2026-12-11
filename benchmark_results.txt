@@ -1,0 +1,18 @@
+linear           N=2708 d=16 K=7  fwd 0.032 ms  fwd+bwd 0.221 ms  peak 1.3 MB
+poincare_ref     N=2708 d=16 K=7  fwd 0.951 ms  fwd+bwd 2.751 ms  peak 7.7 MB
+poincare_fast    N=2708 d=16 K=7  fwd 1.010 ms  fwd+bwd 3.104 ms  peak 2.8 MB
+lorentz_literal  N=2708 d=16 K=7  fwd 0.562 ms  fwd+bwd 1.614 ms  peak 2.0 MB
+lorentz_fast     N=2708 d=16 K=7  fwd 0.460 ms  fwd+bwd 1.199 ms  peak 2.0 MB
+
+linear           N=50000 d=16 K=7  fwd 0.052 ms  fwd+bwd 0.396 ms  peak 10.6 MB
+poincare_ref     N=50000 d=16 K=7  fwd 2.570 ms  fwd+bwd 5.941 ms  peak 121.0 MB
+poincare_fast    N=50000 d=16 K=7  fwd 1.015 ms  fwd+bwd 3.199 ms  peak 39.5 MB
+lorentz_literal  N=50000 d=16 K=7  fwd 0.555 ms  fwd+bwd 1.720 ms  peak 23.6 MB
+lorentz_fast     N=50000 d=16 K=7  fwd 0.447 ms  fwd+bwd 1.210 ms  peak 23.6 MB
+
+linear           N=50000 d=128 K=40  fwd 0.195 ms  fwd+bwd 0.667 ms  peak 74.7 MB
+poincare_ref     N=50000 d=128 K=40  fwd 40.215 ms  fwd+bwd 117.987 ms  peak 4955.3 MB
+poincare_fast    N=50000 d=128 K=40  fwd 1.975 ms  fwd+bwd 6.109 ms  peak 220.4 MB
+lorentz_literal  N=50000 d=128 K=40  fwd 1.522 ms  fwd+bwd 3.111 ms  peak 135.3 MB
+lorentz_fast     N=50000 d=128 K=40  fwd 1.480 ms  fwd+bwd 3.062 ms  peak 135.2 MB
+

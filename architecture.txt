@@ -1,0 +1,10 @@
+Directory/file	                    Responsibility
+models/encoders.py	                Graph neural network encoders
+models/base_models.py	            Task-specific model wrappers and training logic
+models/decoders.py	                Prediction/classification operations
+layers/hyp_layers.py	            Hyperbolic neural network layers
+layers/att_layers.py	            Attention-related operations
+layers/layers.py	                Other neural network layers
+manifolds/poincare.py	            Poincaré ball geometry
+manifolds/hyperboloid.py	        Lorentz/hyperboloid geometry
+manifolds/base.py	                Common manifold interface
